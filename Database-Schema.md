@@ -79,8 +79,8 @@ logo_id | integer | not null
 Column Name | Date Type | Content
 ------------|-----------|--------
 id | integer | primary key, auto increment
-user_1 | integer | not null
-user_2 | integer | not null
+user_1_id | integer | not null
+user_2_id | integer | not null
 * index: user_1
 ***
 
