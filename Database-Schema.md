@@ -24,12 +24,14 @@ id | integer | primary key, auto increment
 user_id | integer | not null
 beer_id | integer | not null
 brewery_id | integer | not null
+venue_id | integer | not null
 content | text 
 photo_id | integer
 rating| integer
 * index: user_id
 * index: beer_id
 * index: brewery_id
+* index: venue_id
 ***
 
 ## `Beers`
