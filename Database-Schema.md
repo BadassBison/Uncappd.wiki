@@ -1,5 +1,5 @@
 # Database Schema
-## Users
+## `Users`
 Column Name | Date Type | Content
 ------------|-----------|--------
 id | integer | primary key, auto increment
@@ -17,7 +17,7 @@ birthday | string
 * index: email, unique 
 ***
 
-## Reviews/Posts
+## `Reviews/Posts`
 Column Name | Date Type | Content
 ------------|-----------|--------
 id | integer | primary key, auto increment
@@ -33,7 +33,7 @@ rating| integer
 * index: photo_id
 ***
 
-## Beers
+## `Beers`
 Column Name | Date Type | Content
 ------------|-----------|--------
 id | integer | primary key, auto increment
@@ -44,7 +44,7 @@ brewery_id | integer | not null
 * index: brewery_id
 ***
 
-## Breweries
+## `Breweries`
 Column Name | Date Type | Content
 ------------|-----------|--------
 id | integer | primary key, auto increment
@@ -54,7 +54,7 @@ category | string | not null
 * index: name, unique
 ***
 
-## Venues
+## `Venues`
 Column Name | Date Type | Content
 ------------|-----------|--------
 id | integer | primary key, auto increment
@@ -64,7 +64,7 @@ category | string | not null
 * index: name, unique
 ***
 
-## Badges
+## `Badges`
 Column Name | Date Type | Content
 ------------|-----------|--------
 id | integer | primary key, auto increment
@@ -75,7 +75,7 @@ logo_id | integer | not null
 * index: logo_id
 ***
 
-## Friends
+## `Friends`
 Column Name | Date Type | Content
 ------------|-----------|--------
 id | integer | primary key, auto increment
@@ -84,7 +84,7 @@ user_2 | integer | not null
 * index: user_1
 ***
 
-## Wishlist
+## `Wishlist`
 Column Name | Date Type | Content
 ------------|-----------|--------
 id | integer | primary key, auto increment
@@ -93,7 +93,7 @@ beer_id | integer | not null
 * index: user_id
 ***
 
-## Favorite Breweries
+## `Favorite Breweries`
 Column Name | Date Type | Content
 ------------|-----------|--------
 id | integer | primary key, auto increment
@@ -102,7 +102,7 @@ brewery_id | integer | not null
 * index: user_id
 ***
 
-## User Badges
+## `User Badges`
 Column Name | Date Type | Content
 ------------|-----------|--------
 id | integer | primary key, auto increment
