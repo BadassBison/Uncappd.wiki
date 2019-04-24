@@ -13,6 +13,8 @@ location | string
 gender | string
 country | string
 birthday | string
+* index: username, unique
+* index: email, unique 
 ***
 
 ## Reviews/Posts
@@ -25,6 +27,10 @@ brewery_id | integer | not null
 content | text 
 photo_id | integer
 rating| integer
+* index: user_id
+* index: beer_id
+* index: brewery_id
+* index: photo_id
 ***
 
 ## Beers
@@ -34,6 +40,8 @@ id | integer | primary key, auto increment
 name | string | not null
 type | string | not null
 brewery_id | integer | not null
+* index: name, unique
+* index: brewery_id
 ***
 
 ## Breweries
@@ -43,6 +51,7 @@ id | integer | primary key, auto increment
 name | string | not null
 location | string | not null
 category | string | not null
+* index: name, unique
 ***
 
 ## Venues
@@ -52,6 +61,7 @@ id | integer | primary key, auto increment
 name | string | not null
 location | string | not null
 category | string | not null
+* index: name, unique
 ***
 
 ## Badges
@@ -61,6 +71,8 @@ id | integer | primary key, auto increment
 name | string | not null
 content | text | not null
 logo_id | integer | not null
+* index: name, unique
+* index: logo_id
 ***
 
 ## Friends
@@ -69,6 +81,7 @@ Column Name | Date Type | Content
 id | integer | primary key, auto increment
 user_1 | integer | not null
 user_2 | integer | not null
+* index: user_1
 ***
 
 ## Wishlist
@@ -77,6 +90,7 @@ Column Name | Date Type | Content
 id | integer | primary key, auto increment
 user_id | integer | not null
 beer_id | integer | not null
+* index: user_id
 ***
 
 ## Favorite Breweries
@@ -85,6 +99,7 @@ Column Name | Date Type | Content
 id | integer | primary key, auto increment
 user_id | integer | not null
 brewery_id | integer | not null
+* index: user_id
 ***
 
 ## User Badges
@@ -93,4 +108,5 @@ Column Name | Date Type | Content
 id | integer | primary key, auto increment
 user_id | integer | not null
 badge_id | integer | not null
+* index: user_id
 ***
