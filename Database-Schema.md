@@ -30,7 +30,6 @@ rating| integer
 * index: user_id
 * index: beer_id
 * index: brewery_id
-* index: photo_id
 ***
 
 ## `Beers`
@@ -72,7 +71,6 @@ name | string | not null
 content | text | not null
 logo_id | integer | not null
 * index: name, unique
-* index: logo_id
 ***
 
 ## `Friends`
