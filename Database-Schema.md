@@ -82,6 +82,7 @@ id | integer | primary key, auto increment
 user_1_id | integer | not null
 user_2_id | integer | not null
 * index: user_1
+* index: user_2
 ***
 
 ## `Wishlist`
