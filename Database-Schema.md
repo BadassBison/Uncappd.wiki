@@ -81,10 +81,18 @@ Column Name | Date Type | Content
 id | integer | primary key, auto increment
 user_1_id | integer | not null
 user_2_id | integer | not null
-accepted | boolean | default false
 * index: user_1
 * index: user_2
 ***
+
+## `Friend Requests`
+id | integer | primary key, auto increment
+requestor_id | integer | not null
+receiver_id | integer | not null
+* index: requestor_id
+* index: receiver_id
+***
+
 
 ## `Wishlist`
 Column Name | Date Type | Content
