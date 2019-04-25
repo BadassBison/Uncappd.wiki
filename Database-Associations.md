@@ -29,7 +29,7 @@ class_name: :Friend
 # User has many friender friends
 has_many: friends_accepted,
 through: :friender_ids,
-source: :friender
+source: :friended
 
 # User has many requested ids
 has_many: requested_ids,
