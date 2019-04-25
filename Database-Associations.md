@@ -9,16 +9,49 @@ primary_key: :id,
 foreign_key: :user_id,
 class_name: :Review
 
-# User has many friends ids
-has_many: friend_ids,
+# User has many friended ids
+has_many: friended_ids,
 primary_key: :id,
-foreign_key: :user_1_id,
+foreign_key: :friended_id,
 class_name: :Friend
 
-# User has many friends
-has_many: friends,
-through: :friend_ids,
-source: :friend
+# User has many friended friends
+has_many: friends_added,
+through: :friended_ids,
+source: :friender
+
+# User has many friender ids
+has_many: friender_ids,
+primary_key: :id,
+foreign_key: :friender_id,
+class_name: :Friend
+
+# User has many friender friends
+has_many: friends_accepted,
+through: :friender_ids,
+source: :friender
+
+# User has many requested ids
+has_many: requested_ids,
+primary_key: :id,
+foreign_key: :requested_id,
+class_name: :FriendRequest
+
+# User has many requested friends
+has_many: requests,
+through: :requested_ids,
+source: :requester
+
+# User has many requester ids
+has_many: requester_ids,
+primary_key: :id,
+foreign_key: :requester_id,
+class_name: :FriendRequest
+
+# User has many requester friends
+has_many: requests,
+through: :requester_ids,
+source: :requested
 
 # User has one wishlist
 has_many: wishlist,
@@ -159,10 +192,30 @@ source: :User
 ## `Friend Model`
 
 ```ruby
-# Friend belongs to friend
-belongs_to: friend,
+# Friender belongs to user
+belongs_to: friender,
 primary_key: :id,
-foreign_key: :user_2_id,
+foreign_key: :friender_id,
+class_name: :User
+
+# Friended belongs to user
+belongs_to: friended,
+primary_key: :id,
+foreign_key: :friended_id,
+class_name: :User
+```
+
+## `FriendRequest Model`
+
+```ruby
+belongs_to: requester,
+primary_key: :id,
+foreign_key: :requester_id,
+class_name: :User
+
+belongs_to: requested,
+primary_key: :id,
+foreign_key: :requested_id,
 class_name: :User
 ```
 
