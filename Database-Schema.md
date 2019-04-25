@@ -81,6 +81,7 @@ Column Name | Date Type | Content
 id | integer | primary key, auto increment
 user_1_id | integer | not null
 user_2_id | integer | not null
+accepted | boolean | default false
 * index: user_1
 * index: user_2
 ***
