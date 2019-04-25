@@ -79,13 +79,15 @@ logo_id | integer | not null
 Column Name | Date Type | Content
 ------------|-----------|--------
 id | integer | primary key, auto increment
-user_1_id | integer | not null
-user_2_id | integer | not null
-* index: user_1
-* index: user_2
+friender_id | integer | not null
+friended_id | integer | not null
+* index: friender_id
+* index: friended_id
 ***
 
 ## `Friend Requests`
+Column Name | Date Type | Content
+------------|-----------|--------
 id | integer | primary key, auto increment
 requestor_id | integer | not null
 receiver_id | integer | not null
