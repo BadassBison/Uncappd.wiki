@@ -221,7 +221,10 @@
         venueExists: ["Can only add venues that do not exist"]
     },
     session: {
-        currentUserId: 3
+        currentUserId: {
+        id: 3
+    },
+        errors: {}
     }
  }
 ```
