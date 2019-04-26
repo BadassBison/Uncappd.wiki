@@ -222,7 +222,7 @@
     },
     session: {
         currentUserId: {
-        id: 3
+            id: 3
     },
         errors: {}
     }
