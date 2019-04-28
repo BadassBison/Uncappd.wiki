@@ -10,4 +10,5 @@ Welcome to the Uncappd wiki!
 * [Database Associations](https://github.com/BadassBison/Uncappd/wiki/Database-Associations)
 * [Sample State](https://github.com/BadassBison/Uncappd/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/BadassBison/Uncappd/wiki/Frontend-Routes-and-Components)
+* [Backend Routes](https://github.com/BadassBison/Uncappd/wiki/Backend-Routes)
 
