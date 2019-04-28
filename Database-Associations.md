@@ -31,6 +31,12 @@ has_many: friends_accepted,
 through: :friender_ids,
 source: :friended
 
+### Unsure if this will work
+# User has many friends
+has_many: friends,
+through: :friends_added,
+source: :friends_accepted
+
 # User has many requested ids
 has_many: requested_ids,
 primary_key: :id,
@@ -38,7 +44,7 @@ foreign_key: :requested_id,
 class_name: :FriendRequest
 
 # User has many requested friends
-has_many: requests,
+has_many: requested_friends,
 through: :requested_ids,
 source: :requester
 
@@ -49,9 +55,15 @@ foreign_key: :requester_id,
 class_name: :FriendRequest
 
 # User has many requester friends
-has_many: requests,
+has_many: requester_friends,
 through: :requester_ids,
 source: :requested
+
+### Unsure if this will work
+# User has many requests
+has_many: requests,
+through: :requested_friends,
+source: :requester_friends
 
 # User has one wishlist
 has_many: wishlist,
