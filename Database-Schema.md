@@ -41,6 +41,7 @@ id | integer | primary key, auto increment
 name | string | not null
 type | string | not null
 rating | float | not null
+count | integer | not null
 brewery_id | integer | not null
 * index: name, unique
 * index: brewery_id
