@@ -40,6 +40,7 @@ Column Name | Date Type | Content
 id | integer | primary key, auto increment
 name | string | not null
 type | string | not null
+rating | float | not null
 brewery_id | integer | not null
 * index: name, unique
 * index: brewery_id
