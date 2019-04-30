@@ -1,6 +1,6 @@
 # Frontend Routes and Components
 
-`### Root`
+### `Root`
 
 * App
     * NavBar
@@ -66,3 +66,6 @@
 
 `/venue/:venueName`
 * Venue profile page
+    * Venue Header
+    * Images
+    * Posts index
