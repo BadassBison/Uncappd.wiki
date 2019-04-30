@@ -1,1 +1,12 @@
-More to come...
+# Backend Routes
+
+## HTML
+
+* `GET /` StaticPagesController#root
+
+## API Endpoints
+
+### `Users`
+
+### `Session`
+
