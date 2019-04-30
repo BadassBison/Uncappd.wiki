@@ -65,12 +65,6 @@ has_many: requests,
 through: :requested_friends,
 source: :requester_friends
 
-# User has one wishlist
-has_many: wishlist,
-primary_key: :id,
-foreign_key: :user_id,
-class_name: :Wishlist
-
 # User has many badge id's
 has_many: badge_ids,
 primary_key: :id,
@@ -229,22 +223,6 @@ belongs_to: requested,
 primary_key: :id,
 foreign_key: :requested_id,
 class_name: :User
-```
-
-## `Wishlist Model`
-
-```ruby
-# Wishlist belongs to user
-belongs_to: user,
-primary_key: :id,
-foreign_key: :user_id,
-class_name: :User
-
-# Wishlist belongs to beer
-belongs_to: beer,
-primary_key: :id,
-foreign_key: :beer_id,
-class_name: :Beer
 ```
 
 ## `FavoriteBrewery Model`
