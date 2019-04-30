@@ -97,16 +97,6 @@ receiver_id | integer | not null
 * index: receiver_id
 ***
 
-
-## `Wishlist`
-Column Name | Date Type | Content
-------------|-----------|--------
-id | integer | primary key, auto increment
-user_id | integer | not null
-beer_id | integer | not null
-* index: user_id
-***
-
 ## `Favorite Breweries`
 Column Name | Date Type | Content
 ------------|-----------|--------
