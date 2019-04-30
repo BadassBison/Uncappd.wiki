@@ -23,7 +23,6 @@ Column Name | Date Type | Content
 id | integer | primary key, auto increment
 user_id | integer | not null
 beer_id | integer | not null
-brewery_id | integer | not null
 venue_id | integer | not null
 content | text 
 photo_id | integer
@@ -39,12 +38,12 @@ Column Name | Date Type | Content
 ------------|-----------|--------
 id | integer | primary key, auto increment
 name | string | not null
-type | string | not null
+beerType | string | not null
 rating | float | not null
-count | integer | not null
 brewery_id | integer | not null
 * index: name, unique
 * index: brewery_id
+TODO: Avg rating by fetching all posts for that beer to get the count
 ***
 
 ## `Breweries`
@@ -65,6 +64,11 @@ name | string | not null
 location | string | not null
 category | string | not null
 * index: name, unique
+***
+
+## `Venues to beer join`
+Column Name | Date Type | Content
+------------|-----------|--------
 ***
 
 ## `Badges`
