@@ -1,5 +1,5 @@
 # Database Schema
-## `Users`
+## `users`
 Column Name | Date Type | Content
 ------------|-----------|--------
 id | integer | primary key, auto increment
