@@ -3,7 +3,7 @@ Welcome to the Uncappd wiki!
 # Uncappd Design Documents
 ***
 
-## [Uncappd Live Site](https://github.com/BadassBison/Uncappd/wiki)
+## [Uncappd Live Site](https://uncappd.herokuapp.com/#/)
 
 * [MVP List](https://github.com/BadassBison/Uncappd/wiki/MVP-List)
 * [Database Schema](https://github.com/BadassBison/Uncappd/wiki/Database-Schema)
