@@ -4,6 +4,7 @@ Welcome to the Uncappd wiki!
 ***
 
 ## [Uncappd Live Site](https://uncappd.herokuapp.com/#/)
+Comparsion site: [Untappd](https://untappd.com/)
 
 * [MVP List](https://github.com/BadassBison/Uncappd/wiki/MVP-List)
 * [Database Schema](https://github.com/BadassBison/Uncappd/wiki/Database-Schema)
